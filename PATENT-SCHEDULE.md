@@ -1,4 +1,4 @@
-# Patent Schedule (GGL Part P)
+# Patent Schedule (Proof Protocol License 1.0 Part P)
 
 Covered Work: PP-SPEC-052: Proof of Efficacy Mapping to the NIST Cybersecurity Framework (CSF) 2.0, version 0.1.0
 Schedule version: 1, published 2026-10-12
