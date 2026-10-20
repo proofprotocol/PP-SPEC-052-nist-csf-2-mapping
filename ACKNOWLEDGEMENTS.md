@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-052: Proof of Efficacy Mapping to the NIST Cybersecurity Framework (CSF) 2.0
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
