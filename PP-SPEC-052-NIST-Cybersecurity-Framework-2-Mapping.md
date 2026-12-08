@@ -1,11 +1,14 @@
 # PP-SPEC-052: Proof of Efficacy Mapping to the NIST Cybersecurity Framework (CSF) 2.0
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | NIST Cybersecurity Framework (CSF) 2.0, NIST CSWP 29 (February 26, 2024) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -115,7 +118,7 @@ NIST CSF 2.0 is a NIST publication. NIST states on its copyright and licensing p
 
 This specification references CSF Function, Category, and Subcategory identifiers and structural terms only. It does not reproduce CSF outcome statements or Implementation Examples.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted or access-controlled, contributors MUST NOT copy protected normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used where legally appropriate.
 
